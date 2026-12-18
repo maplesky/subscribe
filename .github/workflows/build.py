@@ -30,7 +30,17 @@ if basic.status_code == 200:
     list = []
     regex = re.compile(r"vless://[^@\s]+@([^:?#\s]+):(\d+)[^#\s]*#(\S+)")
     for ip, port, remark in regex.findall(text):
-        # 移除字符
-        print(f"${ip} / ${port} / ${remark}")
+        # 转换国旗
+        if re.match(r"[a-zA-Z]{2}", remark ):
+            remark = [countryflag.getflag( remark )]
+        else:
+            remark = ["🇨🇳"]
+        
+        # 添加节点信息
+        with geoip2.database.Reader("GeoLite2-ASN.mmdb") as r:
+            remark.append( r.asn( ip ).autonomous_system_organization )
+
+        print( remark )
+
 
 
