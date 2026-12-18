@@ -19,11 +19,13 @@ if basic.status_code == 200:
 	else:
 	    raw += "=" * (-len(raw) % 4)
 	    decode = base64.b64decode(raw).decode("utf-8", errors="ignore")
-
+	
 	# 转换数据
 	list = []
 	regex = re.compile(r"vless://[^@\s]+@([^?#\s]+)[^#\s]*#(\S+)")
 	for ip, remark in regex.findall( decode ):
+		# 移除字符
+		ramark = ramark.replace("%EF%BF%BD%EF%BF%BD%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91", "")
 	    list.append(f"{ip}#{remark}")
 
 	print( list )
