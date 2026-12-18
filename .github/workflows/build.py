@@ -31,9 +31,6 @@ if basic.status_code == 200:
     regex = re.compile(r"vless://[^@\s]+@([^:?#\s]+):(\d+)[^#\s]*#(\S+)")
     for ip, port, remark in regex.findall(text):
         # 移除字符
-        remark = re.sub( r"%F0%9F%90%B2%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91", "", remark )
+        print(f"${ip} / ${port} / ${remark}")
 
-
-
-    print( list )
 
