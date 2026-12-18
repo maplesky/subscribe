@@ -1,8 +1,8 @@
 # 依赖库
 import re
 import base64
+import countryflag
 
-from pymojis import PymojisManager
 from curl_cffi import requests
 
 # 复用连接
@@ -32,7 +32,7 @@ if basic.status_code == 200:
         split = remark.split("#", 1)[-1] if "#" in remark else remark
         if re.match(r"([a-zA-Z]|%E4%B8%AD%E5%9B%BD)", split):
             m = PymojisManager()
-            remark = m.flag_for( remark )
+            remark = countryflag.getflag( remark )
             
             list.append(f"{ip}#{remark}")
 
