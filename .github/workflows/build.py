@@ -4,7 +4,6 @@ import base64
 import countryflag
 
 from curl_cffi import requests
-from geoip_api import GeoIPLookup
 
 # 复用连接
 session = requests.Session( impersonate = "chrome" )
