@@ -1,4 +1,7 @@
 # 依赖库
+import re
+import base64
+
 from curl_cffi import requests
 
 # 复用连接
@@ -14,4 +17,13 @@ basic = session.get("https://google.sosorg.nyc.mn/sub?uuid=00000000-0000-4000-80
 
 # 转换数据
 if basic.status_code == 200:
-    print( basic.text )
+	# 解码数据
+	decode = base64.b64decode( basic.text )
+
+	# 转换数据
+	list = []
+	regex = re.compile(r"vless://[^@\s]+@([^?#\s]+)[^#\s]*#(\S+)")
+	for ip, remark in regex.findall( decode ):
+	    list.append(f"{ip}#{remark}")
+
+	print( list )
