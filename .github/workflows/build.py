@@ -4,6 +4,7 @@ import base64
 import countryflag
 
 from curl_cffi import requests
+from urllib.parse import unquote
 
 # 复用连接
 session = requests.Session( impersonate = "chrome" )
@@ -42,7 +43,7 @@ if basic.status_code == 200:
             remark += f" { more.get("organization") } / AS{ more.get("asn") }"
 
         # 添加列表
-        list.append(f"{ip}:{port}#{remark}\n")
+        list.append(f"{ip}:{port}#{ unquote( remark ) }\n")
 
     # 缓存写入文件
     with open("country.txt", "w", encoding="utf-8") as f:
