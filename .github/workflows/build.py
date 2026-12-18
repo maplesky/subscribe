@@ -36,9 +36,11 @@ if basic.status_code == 200:
             remark = ["🇨🇳"]
         
         # 添加节点信息
-        more = session.get(f"http://ip-api.com/json/{ip}?fields=status,country,isp,as",  timeout = 15 )
+        more = session.get(f"http://ip-api.com/json/{ip}?fields=status,as",  timeout = 15 )
         if more.status_code == 200:
-            print( more.text )
+            more = more.json()
+            if more.get("status") == 'success':
+                print( more.get("as") )
 
 
 
