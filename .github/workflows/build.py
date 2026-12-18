@@ -31,7 +31,7 @@ if basic.status_code == 200:
         # 筛选节点
         split = remark.split("#", 1)[-1] if "#" in remark else remark
         if re.match(r"([a-zA-Z]|%E4%B8%AD%E5%9B%BD)", split):
-            m = PymojisManager()
+            # 转换国旗
             remark = countryflag.getflag( remark )
             
             list.append(f"{ip}#{remark}")
