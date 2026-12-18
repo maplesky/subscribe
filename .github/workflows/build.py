@@ -39,7 +39,7 @@ if basic.status_code == 200:
         more = session.get(f"https://api.ip.sb/geoip/{ip}",  timeout = 15 )
         if more.status_code == 200:
             more = more.json()
-            remark += f" { more.get("organization") } / { more.get("asn") }"
+            remark += f" { more.get("organization") } / AS{ more.get("asn") }"
 
         # 添加列表
         list.append(f"{ip}:{port}#{remark}\n")
