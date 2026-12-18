@@ -2,9 +2,9 @@
 import re
 import base64
 import countryflag
-import geoip2.database
 
 from curl_cffi import requests
+from geoip_api import GeoIPLookup
 
 # 复用连接
 session = requests.Session( impersonate = "chrome" )
@@ -37,10 +37,10 @@ if basic.status_code == 200:
             remark = ["🇨🇳"]
         
         # 添加节点信息
-        with geoip2.database.Reader("GeoLite2-ASN.mmdb") as r:
-            remark.append( r.asn( ip ).autonomous_system_organization )
+        lookup = GeoIPLookup(download_if_missing=True)
+        result = lookup.lookup( ip )
 
-        print( remark )
+        print( result )
 
 
 
