@@ -37,10 +37,9 @@ if basic.status_code == 200:
             remark = ["🇨🇳"]
         
         # 添加节点信息
-        lookup = GeoIPLookup(download_if_missing=True)
-        result = lookup.lookup( ip )
-
-        print( result )
+        more = session.get(f"http://ip-api.com/json/{ip}?fields=status,country,isp,as",  timeout = 15 )
+        if more.status_code == 200:
+            print( more.text )
 
 
 
