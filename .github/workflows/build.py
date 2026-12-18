@@ -16,12 +16,6 @@ session = requests.Session(
 	
 )
 
-              headers = {
-                  'User-Agent': 'clash',
-                  'Accept': '*/*'
-              }
-
-
 # 转换数据
 basic = session.get("https://sub.mia.xx.kg/sub?uuid=00000000-0000-4000-8000-000000000000&host=example.com")
 
