@@ -35,7 +35,7 @@ if basic.status_code == 200:
             if re.match(r"[a-zA-Z]{2}", remark ):
                 remark = countryflag.getflag( remark )
             else:
-                remark = 🇨🇳
+                remark = "🇨🇳"
             
             list.append(f"{ip}#{remark}")
 
