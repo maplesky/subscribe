@@ -40,9 +40,11 @@ if basic.status_code == 200:
         if more.status_code == 200:
             more = more.json()
             if more.get("status") == 'success':
-                remark += more.get("as")
+                remark += " " + more.get("as")
 
         # 添加列表
         list.append(f"{ip}:{port}#{remark}")
 
-    print( list )
+    # 缓存写入文件
+    with open("country.txt", "w", encoding="utf-8") as f:
+    	f.writelines( list )
