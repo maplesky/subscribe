@@ -42,5 +42,7 @@ if basic.status_code == 200:
             if more.get("status") == 'success':
                 remark += more.get("as")
 
+        # 添加列表
+        list.append(f"{ip}:{port}#{remark}")
 
-
+    print( list )
