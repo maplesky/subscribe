@@ -2,8 +2,8 @@
 import re
 import base64
 
+from pymojis import PymojisManager
 from curl_cffi import requests
-from urllib.parse import unquote
 
 # 复用连接
 session = requests.Session( impersonate = "chrome" )
@@ -31,6 +31,9 @@ if basic.status_code == 200:
         # 筛选节点
         split = remark.split("#", 1)[-1] if "#" in remark else remark
         if re.match(r"([a-zA-Z]|%E4%B8%AD%E5%9B%BD)", split):
+            m = PymojisManager()
+            remark = m.flag_for( remark )
+            
             list.append(f"{ip}#{remark}")
 
     print( list )
