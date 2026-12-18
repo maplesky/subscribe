@@ -25,13 +25,12 @@ if basic.status_code == 200:
 	list = []
 	regex = re.compile(r"vless://[^@\s]+@([^?#\s]+)[^#\s]*#(\S+)")
 	for ip, remark in regex.findall( decode ):
+		# 移除字符
+		remark = re.sub( r"%F0%9F%90%B2%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91", "", remark )
+
 		# 筛选节点
 	    split = remark.split("#", 1)[-1] if "#" in remark else remark
 	    if re.match(r"([a-zA-Z]|%E4%B8%AD%E5%9B%BD)", split):
-		    remark = remark.replace(
-		        "%F0%9F%90%B2%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91",
-		        ""
-		    )
 	    	list.append(f"{ip}#{remark}")
 
 	print( list )
