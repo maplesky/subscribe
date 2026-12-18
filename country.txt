@@ -1,68 +1,68 @@
-43.161.253.90:443#🇭🇰 AS132203 Tencent Building, Kejizhongyi Avenue
-43.135.6.72:443#🇭🇰 AS132203 Tencent Building, Kejizhongyi Avenue
-39.109.114.70:443#🇭🇰 AS142403 YISU CLOUD LTD
-154.9.24.17:2053#🇭🇰 AS1014 NetLab Global
-38.55.101.190:443#🇭🇰 AS967 VMISS Inc.
-43.160.239.192:8443#🇸🇬 AS132203 Tencent Building, Kejizhongyi Avenue
-35.247.177.170:443#🇸🇬 AS396982 Google LLC
-188.253.125.138:8443#🇸🇬 AS38136 Akari Networks
-43.161.246.243:443#🇸🇬 AS132203 Tencent Building, Kejizhongyi Avenue
-217.116.172.39:443#🇸🇬 AS209699 Coaxial Cable LLC
-128.1.186.182:443#🇸🇬 AS21859 Zenlayer Inc
-167.71.213.95:443#🇸🇬 AS14061 DigitalOcean, LLC
-82.109.96.171:8443#🇸🇬 AS142433 DATAWAVE GLOBAL LLC
-45.88.42.152:443#🇸🇬 AS212238 Datacamp Limited
-185.115.207.58:443#🇸🇬 AS212336 ByteVirt LLC
-103.155.232.7:8443#🇯🇵 AS3258 xTom Japan Corporation
-43.170.8.95:443#🇯🇵 AS139341 ACE
-156.246.95.130:8443#🇯🇵 AS61112 AkileCloud Network
-43.206.161.216:443#🇯🇵 AS16509 Amazon.com, Inc.
-13.158.71.221:443#🇯🇵 AS16509 Amazon.com, Inc.
-156.246.91.97:8443#🇯🇵 AS61112 AkileCloud Network
-45.192.249.158:443#🇯🇵 AS61112 AkileCloud Network
-158.51.109.92:443#🇯🇵 AS18526 DDPS Networks, LLC
-216.23.123.200:8443#🇯🇵 AS205548 ZOUTER LIMITED
-45.76.216.65:443#🇯🇵 AS20473 The Constant Company, LLC
-211.76.176.104:8443#🇹🇼 AS131642 Pittqiao Network Information Co.,Ltd.
-35.221.218.242:443#🇹🇼 AS396982 Google LLC
-104.199.253.109:10086#🇹🇼 AS396982 Google LLC
-43.213.47.40:443#🇹🇼 AS16509 Amazon.com, Inc.
-34.81.17.43:443#🇹🇼 AS396982 Google LLC
-156.245.236.112:443#🇹🇼 AS54801 Zillion Network Inc.
-82.152.90.113:443#🇹🇼 AS61112 AkileCloud Network
-140.235.39.99:443#🇹🇼 AS212336 ByteVirt LLC
-103.160.180.30:8443#🇹🇼 AS38136 Akari Networks
-69.8.139.197:443#🇹🇼 AS212336 ByteVirt LLC
-138.2.126.130:443#🇰🇷 AS31898 Oracle Corporation
-121.174.123.40:12353#🇰🇷 AS4766 Korea Telecom
-43.108.80.72:443#🇰🇷 AS45102 Alibaba (US) Technology Co., Ltd.
-152.70.250.254:443#🇰🇷 AS31898 Oracle Corporation
-64.110.79.66:8443#🇰🇷 AS31898 Oracle Corporation
-211.227.110.228:12297#🇰🇷 AS4766 Korea Telecom
-175.203.180.125:12118#🇰🇷 AS4766 Korea Telecom
-144.24.91.30:8443#🇰🇷 AS31898 Oracle Corporation
-123.111.169.70:2053#🇰🇷 AS9318 SK Broadband Co Ltd
-123.111.169.70:2087#🇰🇷 AS9318 SK Broadband Co Ltd
-104.224.129.38:443#🇺🇸
-95.169.6.159:443#🇺🇸
-95.169.15.75:443#🇺🇸
-95.169.10.249:443#🇺🇸
-144.34.225.120:443#🇺🇸
-199.180.118.170:443#🇺🇸
-144.34.154.125:443#🇺🇸
-45.62.126.93:443#🇺🇸
-173.242.122.235:443#🇺🇸
-45.62.116.196:443#🇺🇸
-87.120.126.180:443#🇩🇪
-152.70.161.6:443#🇩🇪
-91.107.167.108:2087#🇩🇪
-48.102.252.93:8443#🇩🇪
-2.27.19.212:2053#🇩🇪
-2.26.21.14:443#🇩🇪
-143.20.160.48:443#🇩🇪
-195.123.237.48:443#🇩🇪
-144.31.76.57:2053#🇩🇪
-152.89.106.156:2087#🇩🇪
+43.161.253.90:443#🇭🇰 Tencent cloud computing / 132203
+43.135.6.72:443#🇭🇰 Tencent cloud computing / 132203
+39.109.114.70:443#🇭🇰 Yisu Cloud / 142403
+154.9.24.17:2053#🇭🇰 NetLab Global / 1014
+38.55.101.190:443#🇭🇰 VMISS / 967
+43.160.239.192:8443#🇸🇬 Tencent cloud computing / 132203
+35.247.177.170:443#🇸🇬 Google Cloud / 396982
+188.253.125.138:8443#🇸🇬 Akari Networks / 38136
+43.161.246.243:443#🇸🇬 Tencent cloud computing / 132203
+217.116.172.39:443#🇸🇬 Coaxial Cable / 209699
+128.1.186.182:443#🇸🇬 Zenlayer / 21859
+167.71.213.95:443#🇸🇬 Digital Ocean / 14061
+82.109.96.171:8443#🇸🇬 Datawave Global / 142433
+45.88.42.152:443#🇸🇬 Datacamp / 212238
+185.115.207.58:443#🇸🇬 ByteVirt / 212336
+103.155.232.7:8443#🇯🇵 xTom Japan Corporation / 3258
+43.170.8.95:443#🇯🇵 ACE CDN / 139341
+156.246.95.130:8443#🇯🇵 Akile / 61112
+43.206.161.216:443#🇯🇵 Amazon.com / 16509
+13.158.71.221:443#🇯🇵 Amazon.com / 16509
+156.246.91.97:8443#🇯🇵 Akile / 61112
+45.192.249.158:443#🇯🇵 Akile / 61112
+158.51.109.92:443#🇯🇵 DDPS Networks, LLC / 18526
+216.23.123.200:8443#🇯🇵 Zouter / 205548
+45.76.216.65:443#🇯🇵 Vultr / 20473
+211.76.176.104:8443#🇹🇼 Pittqiao Network Information / 131642
+35.221.218.242:443#🇹🇼 Google Cloud / 396982
+104.199.253.109:10086#🇹🇼 Google Cloud / 396982
+43.213.47.40:443#🇹🇼 Amazon.com / 16509
+34.81.17.43:443#🇹🇼 Google Cloud / 396982
+156.245.236.112:443#🇹🇼 Zillion Network / 54801
+82.152.90.113:443#🇹🇼 Akile / 61112
+140.235.39.99:443#🇹🇼 ByteVirt / 212336
+103.160.180.30:8443#🇹🇼 Akari Networks / 38136
+69.8.139.197:443#🇹🇼 ByteVirt / 212336
+138.2.126.130:443#🇰🇷 Oracle Cloud / 31898
+121.174.123.40:12353#🇰🇷 KT / 4766
+43.108.80.72:443#🇰🇷 Alibaba / 45102
+152.70.250.254:443#🇰🇷 Oracle Cloud / 31898
+64.110.79.66:8443#🇰🇷 Oracle Cloud / 31898
+211.227.110.228:12297#🇰🇷 KT / 4766
+175.203.180.125:12118#🇰🇷 KT / 4766
+144.24.91.30:8443#🇰🇷 Oracle Cloud / 31898
+123.111.169.70:2053#🇰🇷 SK Broadband / 9318
+123.111.169.70:2087#🇰🇷 SK Broadband / 9318
+104.224.129.38:443#🇺🇸 IT7 Networks / 25820
+95.169.6.159:443#🇺🇸 IT7 Networks Inc / 25820
+95.169.15.75:443#🇺🇸 IT7 Networks Inc / 25820
+95.169.10.249:443#🇺🇸 IT7 Networks Inc / 25820
+144.34.225.120:443#🇺🇸 IT7 Networks Inc / 25820
+199.180.118.170:443#🇺🇸 IT7 Networks Inc / 25820
+144.34.154.125:443#🇺🇸 IT7 Networks Inc / 25820
+45.62.126.93:443#🇺🇸 IT7 Networks / 25820
+173.242.122.235:443#🇺🇸 IT7 Networks Inc / 25820
+45.62.116.196:443#🇺🇸 IT7 Networks / 25820
+87.120.126.180:443#🇩🇪 H2nexus Cloud Services - Fzco / 215730
+152.70.161.6:443#🇩🇪 Oracle Cloud / 31898
+91.107.167.108:2087#🇩🇪 Hetzner Online / 24940
+48.102.252.93:8443#🇩🇪 F3 Cloud / 200203
+2.27.19.212:2053#🇩🇪 Newinfo Systems Global / 216127
+2.26.21.14:443#🇩🇪 DpkgSoft International / 215590
+143.20.160.48:443#🇩🇪 Datacamp / 212238
+195.123.237.48:443#🇩🇪 Route 95 / 21100
+144.31.76.57:2053#🇩🇪 U1 Digital Services / 213877
+152.89.106.156:2087#🇩🇪 netcup / 197540
 ctcc.cloudflare.seeck.cn:443#🇨🇳
 cmcc.cloudflare.seeck.cn:443#🇨🇳
 cucc.cloudflare.seeck.cn:443#🇨🇳
