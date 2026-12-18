@@ -20,7 +20,20 @@ if basic.status_code == 200:
         text += "=" * (-len( text ) % 4)
         text = base64.b64decode( text ).decode("utf-8", errors="ignore")
 
-    # 筛选残留
+    # 筛选多余节点
     text = re.sub(r"^.*%E5%AE%98%E6%96%B9.*\n?", "", text, flags=re.MULTILINE)
 
-    print( text )
+    # 移除多余字符
+    text = text.replace("%F0%9F%90%B2%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91", "")
+    
+    # 转换数据
+    list = []
+    regex = re.compile(r"vless://[^@\s]+@([^:?#\s]+):(\d+)[^#\s]*#(\S+)")
+    for ip, port, remark in regex.findall(text):
+        # 移除字符
+        remark = re.sub( r"%F0%9F%90%B2%E2%84%A2%EF%B8%8F%E3%80%90%E5%85%8D%E8%B4%B9%E5%85%B1%E4%BA%AB%E3%80%91", "", remark )
+
+
+
+    print( list )
+
