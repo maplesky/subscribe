@@ -18,7 +18,7 @@ jobs:
       uses: actions/checkout@v7
 
     - name: 安装依赖组件
-      run: pip install geoip2 curl_cffi countryflag
+      run: pip install curl_cffi countryflag
 
     - name: 筛选优选地址
       run: python -u .github/workflows/build.py
