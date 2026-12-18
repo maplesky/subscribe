@@ -33,7 +33,7 @@ if basic.status_code == 200:
         if re.match(r"[a-zA-Z]{2}", remark ):
             remark = countryflag.getflag( remark )
         else:
-            remark = "🇨🇳"
+            remark = f"🇨🇳 { remark }"
         
         # 添加节点信息
         more = session.get(f"https://api.ip.sb/geoip/{ip}",  timeout = 15 )
