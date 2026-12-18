@@ -31,16 +31,16 @@ if basic.status_code == 200:
     for ip, port, remark in regex.findall(text):
         # 转换国旗
         if re.match(r"[a-zA-Z]{2}", remark ):
-            remark = [countryflag.getflag( remark )]
+            remark = countryflag.getflag( remark )
         else:
-            remark = ["🇨🇳"]
+            remark = "🇨🇳"
         
         # 添加节点信息
         more = session.get(f"http://ip-api.com/json/{ip}?fields=status,as",  timeout = 15 )
         if more.status_code == 200:
             more = more.json()
             if more.get("status") == 'success':
-                print( more.get("as") )
+                remark += more.get("as")
 
 
 
