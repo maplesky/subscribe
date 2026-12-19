@@ -1,7 +1,5 @@
 # 依赖库
 import re
-import base64
-import countryflag
 
 from curl_cffi import requests
 
