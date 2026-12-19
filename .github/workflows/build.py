@@ -18,7 +18,7 @@ if basic.status_code == 200:
     for ip, port, remark in regex.findall( basic.text ):
         if re.search( r"[a-z]{2}", remark, re.I ):
             more = session.get( f"https://api.vore.top/api/IPdata?ip={ ip }",  timeout = 15 )
-            if more.status_code == 200 and :
+            if more.status_code == 200 :
                 more = more.json().get("detail")
                 remark = f"{ countryflag.getflag( remark ) } { more.get("org") } / { more.get("asn") }"
         else:
