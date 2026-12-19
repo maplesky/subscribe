@@ -20,9 +20,7 @@ if basic.status_code == 200:
             more = session.get( f"https://api.vore.top/api/IPdata?ip={ ip }",  timeout = 15 )
             if more.status_code == 200 :
                 more = more.json().get("detail")
-                remark = f"{ countryflag.getflag( remark ) } { more.get("org") } / { more.get("asn") }"
-        else:
-            remark = f"🇨🇳 { remark }"
+                remark = f"{ remark } / { more.get("org") } / { more.get("asn") }"
 
         list.append(f"{ip}:{port}#{remark}\n")
 
