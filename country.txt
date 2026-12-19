@@ -1,74 +1,74 @@
-45.221.115.182:443#🇭🇰 VMISS Inc. / AS967
-43.254.164.142:8443#🇭🇰 VH Global Limited / AS42960
-54.46.29.202:8004#🇭🇰 Amazon.com, Inc. / AS16509
-154.36.174.203:443#🇭🇰 NetLab Global / AS979
-43.254.164.45:8443#🇭🇰 VH Global Limited / AS42960
-43.161.253.90:443#🇭🇰 Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
-149.104.6.40:443#🇭🇰 XNNET LLC / AS932
-43.198.87.58:443#🇭🇰 Amazon.com, Inc. / AS16509
-182.16.82.166:8443#🇭🇰 Netsec Limited / AS45753
-43.254.164.112:8443#🇭🇰 VH Global Limited / AS42960
-163.61.44.174:443#🇸🇬 Onidel Pty Ltd / AS152900
-206.189.38.220:443#🇸🇬 DigitalOcean, LLC / AS14061
-188.239.19.57:443#🇸🇬 Huawei International Pte. Ltd. / AS136907
-43.161.246.243:443#🇸🇬 Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
-47.84.87.77:443#🇸🇬 Alibaba US Technology Co., Ltd. / AS45102
-43.252.21.237:443#🇸🇬 HaloCloud Network Limited / AS50385
-150.109.146.210:443#🇸🇬 Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
-213.163.196.250:443#🇸🇬 UpCloud Ltd / AS202053
-167.104.100.76:443#🇸🇬 SIBERFY PRIVATE LIMITED / AS135598
-146.190.102.182:443#🇸🇬 DigitalOcean, LLC / AS14061
-206.237.120.25:443#🇯🇵 VMISS Inc. / AS400464
-158.51.109.92:443#🇯🇵 DDPS Networks, LLC / AS18526
-195.245.229.238:443#🇯🇵 xTom Limited / AS4785
-91.199.209.146:443#🇯🇵 xTom Japan Corporation / AS3258
-202.182.111.175:443#🇯🇵 The Constant Company, LLC / AS20473
-155.117.155.95:443#🇯🇵 ByteVirt LLC / AS212336
-168.138.193.193:443#🇯🇵 Oracle Corporation / AS31898
-103.201.130.76:443#🇯🇵 xTom Japan Corporation / AS3258
-177.0.143.32:443#🇯🇵 Prime Security Corp. / AS400618
-4.216.52.16:443#🇯🇵 Microsoft Corporation / AS8075
-34.81.27.246:443#🇹🇼 Google LLC / AS396982
-165.154.194.32:443#🇹🇼 Scloud Pte Ltd / AS142002
-78.105.183.2:443#🇹🇼 DATAWAVE GLOBAL LLC / AS142433
-104.199.253.109:443#🇹🇼 Google LLC / AS396982
-35.189.187.249:443#🇹🇼 Google LLC / AS396982
-156.245.236.112:443#🇹🇼 Zillion Network Inc. / AS54801
-104.199.253.109:10086#🇹🇼 Google LLC / AS396982
-211.76.176.104:8443#🇹🇼 Pittqiao Network Information Co.,Ltd. / AS131642
-43.213.47.40:443#🇹🇼 Amazon.com, Inc. / AS16509
-140.115.53.51:443#🇹🇼 National Central University / AS18420
-115.1.222.80:443#🇰🇷 KT Corporation / AS4766
-193.123.253.209:443#🇰🇷 Oracle Corporation / AS31898
-138.2.126.130:443#🇰🇷 Oracle Corporation / AS31898
-152.69.227.76:8443#🇰🇷 Oracle Corporation / AS31898
-168.107.39.4:443#🇰🇷 Oracle Corporation / AS31898
-144.24.84.206:443#🇰🇷 Oracle Corporation / AS31898
-168.110.125.14:443#🇰🇷 Oracle Corporation / AS31898
-47.80.23.19:443#🇰🇷 Alibaba US Technology Co., Ltd. / AS45102
-129.154.49.132:443#🇰🇷 Oracle Corporation / AS31898
-138.2.119.68:443#🇰🇷 Oracle Corporation / AS31898
-216.167.118.237:443#🇺🇸 NetLab Global / AS979
-192.220.64.171:443#🇺🇸 NTT America, Inc. / AS2914
-142.252.101.60:443#🇺🇸 EASY LINK LLC / AS46783
-173.242.119.69:443#🇺🇸 IT7 Networks Inc / AS25820
-95.169.10.249:443#🇺🇸 IT7 Networks Inc / AS25820
-144.34.233.55:443#🇺🇸 IT7 Networks Inc / AS25820
-45.78.72.73:8443#🇺🇸 IT7 Networks Inc / AS25820
-173.242.122.235:443#🇺🇸 IT7 Networks Inc / AS25820
-45.62.116.196:443#🇺🇸 IT7 Networks Inc / AS25820
-67.230.173.38:443#🇺🇸 IT7 Networks Inc / AS25820
-5.61.42.102:8443#🇩🇪 Leaseweb Deutschland GmbH / AS28753
-93.115.175.158:8443#🇩🇪 CHSL ONE LTD / AS210546
-103.228.169.206:443#🇩🇪 Fornex Hosting S.L. / AS44051
-2.27.8.104:443#🇩🇪 U1 Digital Services Ltd / AS213877
-2.26.114.96:443#🇩🇪 U1 Digital Services Ltd / AS213877
-5.45.103.67:443#🇩🇪 netcup GmbH / AS197540
-185.249.155.202:443#🇩🇪 U1 Digital Services Ltd / AS213877
-158.101.183.27:8443#🇩🇪 Oracle Corporation / AS31898
-144.31.199.198:443#🇩🇪 U1 Digital Services Ltd / AS213877
-104.248.242.82:443#🇩🇪 DigitalOcean, LLC / AS14061
-ctcc.cloudflare.seeck.cn:443#🇨🇳 中国电信
-cmcc.cloudflare.seeck.cn:443#🇨🇳 中国移动
-cucc.cloudflare.seeck.cn:443#🇨🇳 中国联通
-cloudflare.seeck.cn:443#🇨🇳 中国三网
+45.221.115.182:443#HK / VMISS Inc. / AS967
+43.254.164.142:8443#HK / VH Global Limited / AS42960
+54.46.29.202:8004#HK / Amazon.com, Inc. / AS16509
+154.36.174.203:443#HK / NetLab Global / AS979
+43.254.164.45:8443#HK / VH Global Limited / AS42960
+43.161.253.90:443#HK / Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
+149.104.6.40:443#HK / XNNET LLC / AS932
+43.198.87.58:443#HK / Amazon.com, Inc. / AS16509
+182.16.82.166:8443#HK / Netsec Limited / AS45753
+43.254.164.112:8443#HK / VH Global Limited / AS42960
+163.61.44.174:443#SG / Onidel Pty Ltd / AS152900
+206.189.38.220:443#SG / DigitalOcean, LLC / AS14061
+188.239.19.57:443#SG / Huawei International Pte. Ltd. / AS136907
+43.161.246.243:443#SG / Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
+47.84.87.77:443#SG / Alibaba US Technology Co., Ltd. / AS45102
+43.252.21.237:443#SG / HaloCloud Network Limited / AS50385
+150.109.146.210:443#SG / Shenzhen Tencent Computer Systems Co., Ltd. / AS132203
+213.163.196.250:443#SG / UpCloud Ltd / AS202053
+167.104.100.76:443#SG / SIBERFY PRIVATE LIMITED / AS135598
+146.190.102.182:443#SG / DigitalOcean, LLC / AS14061
+206.237.120.25:443#JP / VMISS Inc. / AS400464
+158.51.109.92:443#JP / DDPS Networks, LLC / AS18526
+195.245.229.238:443#JP / xTom Limited / AS4785
+91.199.209.146:443#JP / xTom Japan Corporation / AS3258
+202.182.111.175:443#JP / The Constant Company, LLC / AS20473
+155.117.155.95:443#JP / ByteVirt LLC / AS212336
+168.138.193.193:443#JP / Oracle Corporation / AS31898
+103.201.130.76:443#JP / xTom Japan Corporation / AS3258
+177.0.143.32:443#JP / Prime Security Corp. / AS400618
+4.216.52.16:443#JP / Microsoft Corporation / AS8075
+34.81.27.246:443#TW / Google LLC / AS396982
+165.154.194.32:443#TW / Scloud Pte Ltd / AS142002
+78.105.183.2:443#TW / DATAWAVE GLOBAL LLC / AS142433
+104.199.253.109:443#TW / Google LLC / AS396982
+35.189.187.249:443#TW / Google LLC / AS396982
+156.245.236.112:443#TW / Zillion Network Inc. / AS54801
+104.199.253.109:10086#TW / Google LLC / AS396982
+211.76.176.104:8443#TW / Pittqiao Network Information Co.,Ltd. / AS131642
+43.213.47.40:443#TW / Amazon.com, Inc. / AS16509
+140.115.53.51:443#TW / National Central University / AS18420
+115.1.222.80:443#KR / KT Corporation / AS4766
+193.123.253.209:443#KR / Oracle Corporation / AS31898
+138.2.126.130:443#KR / Oracle Corporation / AS31898
+152.69.227.76:8443#KR / Oracle Corporation / AS31898
+168.107.39.4:443#KR / Oracle Corporation / AS31898
+144.24.84.206:443#KR / Oracle Corporation / AS31898
+168.110.125.14:443#KR / Oracle Corporation / AS31898
+47.80.23.19:443#KR / Alibaba US Technology Co., Ltd. / AS45102
+129.154.49.132:443#KR / Oracle Corporation / AS31898
+138.2.119.68:443#KR / Oracle Corporation / AS31898
+216.167.118.237:443#US / NetLab Global / AS979
+192.220.64.171:443#US / NTT America, Inc. / AS2914
+142.252.101.60:443#US / EASY LINK LLC / AS46783
+173.242.119.69:443#US / IT7 Networks Inc / AS25820
+95.169.10.249:443#US / IT7 Networks Inc / AS25820
+144.34.233.55:443#US / IT7 Networks Inc / AS25820
+45.78.72.73:8443#US / IT7 Networks Inc / AS25820
+173.242.122.235:443#US / IT7 Networks Inc / AS25820
+45.62.116.196:443#US / IT7 Networks Inc / AS25820
+67.230.173.38:443#US / IT7 Networks Inc / AS25820
+5.61.42.102:8443#DE / Leaseweb Deutschland GmbH / AS28753
+93.115.175.158:8443#DE / CHSL ONE LTD / AS210546
+103.228.169.206:443#DE / Fornex Hosting S.L. / AS44051
+2.27.8.104:443#DE / U1 Digital Services Ltd / AS213877
+2.26.114.96:443#DE / U1 Digital Services Ltd / AS213877
+5.45.103.67:443#DE / netcup GmbH / AS197540
+185.249.155.202:443#DE / U1 Digital Services Ltd / AS213877
+158.101.183.27:8443#DE / Oracle Corporation / AS31898
+144.31.199.198:443#DE / U1 Digital Services Ltd / AS213877
+104.248.242.82:443#DE / DigitalOcean, LLC / AS14061
+ctcc.cloudflare.seeck.cn:443#中国电信
+cmcc.cloudflare.seeck.cn:443#中国移动
+cucc.cloudflare.seeck.cn:443#中国联通
+cloudflare.seeck.cn:443#中国三网
