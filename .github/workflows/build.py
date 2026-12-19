@@ -13,7 +13,7 @@ basic = session.get("https://bestcf.pages.dev/tiancheng/all.txt",  timeout = 15 
 
 # 转换数据
 if basic.status_code == 200:
-    results = []
+    list = []
     regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?(HK|TW|JP|KR|SG|US|DE|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)")
     for ip, port, remark in regex.findall( basic.text ):
         if re.search( r"[a-z]{2}", remark, re.I ):
@@ -23,7 +23,9 @@ if basic.status_code == 200:
                 remark = f"{ countryflag.getflag( remark ) } { more.get("org") } / { more.get("asn") }"
         else:
             remark = f"🇨🇳 { remark }"
-            
-        results.append(f"{ip}:{port}#{remark}")
-    
-    print("\n".join(results))
+
+        list.append(f"{ip}:{port}#{remark}")
+
+    # 缓存写入文件
+    with open("country.txt", "w", encoding="utf-8") as f:
+        f.writelines( text )
