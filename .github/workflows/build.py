@@ -17,8 +17,12 @@ if best.status_code == 200:
     # 筛选多余节点
     text = re.sub( r"^.*BestCF.*(?:\r?\n|$)", "", best.text, flags=re.MULTILINE )
 
+    def rule(m):
+        tag = m.group(1)
+        return m.group(0) + "aaa#" + tag
+
     # 移除多余字符
-    text = re.sub( r"#.*?(HK|SG|JP|TW|KR|US|DE|中国(?:电信|移动|联通|三网)).*$", r"#\1", text, flags=re.MULTILINE )
+    text = re.sub( r"#.*?(HK|SG|JP|TW|KR|US|DE|中国(?:电信|移动|联通|三网)).*$", rule, text, flags=re.MULTILINE )
 
     print( text )
 
