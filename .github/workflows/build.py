@@ -15,7 +15,7 @@ basic = session.get("https://bestcf.pages.dev/tiancheng/all.txt",  timeout = 15 
 # 转换数据
 if basic.status_code == 200:
     results = []
-    regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?(TW|HK|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)" )
+    regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?([a-zA-Z]{2}|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)" )
     for ip, port, remark in regex.findall( basic.text ):
         results.append(f"{ip}:{port}#{remark}")
     
