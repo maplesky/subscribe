@@ -24,7 +24,7 @@ if basic.status_code == 200:
         else:
             remark = f"🇨🇳 { remark }"
 
-        list.append(f"{ip}:{port}#{remark}")
+        list.append(f"{ip}:{port}#{remark}\n")
 
     # 缓存写入文件
     with open("country.txt", "w", encoding="utf-8") as f:
