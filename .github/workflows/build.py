@@ -28,4 +28,4 @@ if basic.status_code == 200:
 
     # 缓存写入文件
     with open("country.txt", "w", encoding="utf-8") as f:
-        f.writelines( text )
+        f.writelines( list )
