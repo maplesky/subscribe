@@ -17,9 +17,12 @@ if basic.status_code == 200:
     regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?(HK|TW|JP|KR|SG|US|DE|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)")
     for ip, port, remark in regex.findall( basic.text ):
         if re.search( r"[a-z]{2}", remark, re.I ):
-            remark = f"{ countryflag.getflag( remark ) } { remark }"
+            more = session.get(f"https://ipapi.co/{ ip }/json/",  timeout = 15 )
+            if more.status_code == 200:
+                more = more.json()
+                remark = f"countryflag.getflag( remark ) { more.get("org") } / { more.get("asn") }"
         else:
-            remark = f"🇨🇳 { remark }"
+            remark = "🇨🇳"
             
         results.append(f"{ip}:{port}#{remark}")
     
