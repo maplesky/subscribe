@@ -1,11 +1,11 @@
 dns {
     upstream {
-        local: 'udp://127.0.0.1:53' -> direct
+        local: 'https://dns.alidns.com/dns-query'
         remote: 'https://cloudflare-dns.com/dns-query'
     }
     routing {
         request {
-            qname( geosite:category-ads-all ) -> reject
+            qtype( https ) -> reject
             qname( geosite: geolocation-!cn ) -> remote
             fallback: local
         }
