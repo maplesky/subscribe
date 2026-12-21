@@ -19,7 +19,7 @@ best = session.get("https://bestcf.pages.dev/tiancheng/all.txt",  timeout = 15 )
 if best.status_code == 200:
     regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?(HK|TW|JP|KR|SG|US|DE|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)")
     for ip, port, remark in regex.findall( best.text ):
-        if re.search(r"[a-zA-Z]", remark, re.I):
+        if re.search( r"[a-zA-Z]", remark, re.I ):
             more = session.get( f"https://api.vore.top/api/IPdata?ip={ ip }",  timeout = 15 )
             if more.status_code == 200 :
                 more = more.json().get("detail")
