@@ -6,7 +6,7 @@ from datetime import datetime, timezone, timedelta
 # 临时缓存及时间戳
 zone = timezone(timedelta(hours=8))
 now = datetime.now( zone )
-cache = [f"Updated: { now.strftime("%Y-%m-%d %H:%M:%S %z") }"]
+cache = [f# "Updated: { now.strftime("%Y-%m-%d %H:%M:%S %z") }\n"]
 
 # 复用连接
 session = requests.Session( impersonate = "chrome" )
