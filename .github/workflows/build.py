@@ -15,7 +15,7 @@ session = requests.Session( impersonate = "chrome" )
 best = session.get("https://bestcf.pages.dev/tiancheng/all.txt",  timeout = 15 )
 
 # 转换数据
-if basic.status_code == 200:
+if best.status_code == 200:
     regex = re.compile( r"(?m)^([^\s:#]+):(\d+)#.*?(HK|TW|JP|KR|SG|US|DE|中国(?:电信|移动|联通|三网))(?:\b|[^\w一-龥]|$)")
     for ip, port, remark in regex.findall( best.text ):
         cache.append(f"{ip}:{port}#{remark}\n")
