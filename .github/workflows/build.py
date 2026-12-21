@@ -24,7 +24,7 @@ if best.status_code == 200:
             if more.status_code == 200 :
                 more = more.json().get("detail")
                 remark = f"{ countryflag.getflag( remark ) } { more.get("org") } / { more.get("asn") }"
-        else
+        else:
             remark = "🇨🇳 " + remark
             
         cache.append(f"{ip}:{port}#{remark}\n")
