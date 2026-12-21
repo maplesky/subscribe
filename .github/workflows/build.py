@@ -1,6 +1,5 @@
 # 依赖库
 import re
-import countryflag
 from curl_cffi import requests
 from datetime import datetime, timezone, timedelta
 
@@ -23,7 +22,7 @@ if best.status_code == 200:
             more = session.get( f"https://api.vore.top/api/IPdata?ip={ ip }",  timeout = 15 )
             if more.status_code == 200 :
                 more = more.json().get("detail")
-                remark = f"{ countryflag.getflag( remark ) } { more.get("org") } / { more.get("asn") }"
+                remark += f" { more.get("org") } / { more.get("asn") }"
         else:
             remark = "🇨🇳 " + remark
             
