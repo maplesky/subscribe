@@ -29,9 +29,6 @@ if best.status_code == 200:
             
         cache.append(f"{ip}:{port}#{remark}\n")
 
-    print( cache )
-        
-
     # 缓存写入文件
     with open("country.txt", "w", encoding="utf-8") as f:
         f.writelines( cache )
